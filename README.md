@@ -1,4 +1,4 @@
-# Playground
+# About
 Notes, learning materials, hobby projects, coding experiments. GitHub is my Obsidian
 
 
